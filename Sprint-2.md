@@ -17,4 +17,4 @@ F12 | Liste over sensor | Det skal være muligt at hente en liste over sensorer 
 
 
 # Verb / Noun Analysis
-![](https://i.imgur.com/o5R2BsG.png)
+![](https://i.imgur.com/jilJ6ss.png)
