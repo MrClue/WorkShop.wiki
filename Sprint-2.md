@@ -20,4 +20,4 @@ F12 | Liste over sensor | Det skal være muligt at hente en liste over sensorer 
 ![](https://i.imgur.com/jilJ6ss.png)
 
 #UML Klassediagram
-![](https://imgur.com/a/Il5udwm)
+![](https://i.imgur.com/8mZmXX7.png)
