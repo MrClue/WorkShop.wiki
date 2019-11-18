@@ -2,3 +2,5 @@
 #### Sprints
 - [Sprint 2](https://github.com/MrClue/WorkShop/wiki/Sprint-2)
 ---
+#### Logbog
+- [Logbog 18/11](https://github.com/MrClue/WorkShop/wiki/)
