@@ -14,3 +14,7 @@ F09 | Hente sensorværdi | Det skal være muligt at hente sensorværdien.
 F10 | Liste over bygninger | Det skal være muligt at hente en liste over bygninger der er tilføjet til systemet.
 F11 | Liste over aktuatorer | Det skal være muligt at hente en liste over aktuatorer associeret med en given bygning.
 F12 | Liste over sensor | Det skal være muligt at hente en liste over sensorer der er associeret med en given bygning.
+
+
+# Verb / Noun Analysis
+![](https://imgur.com/o5R2BsG)
