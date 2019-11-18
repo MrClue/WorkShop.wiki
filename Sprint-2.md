@@ -18,3 +18,6 @@ F12 | Liste over sensor | Det skal være muligt at hente en liste over sensorer 
 
 # Verb / Noun Analysis
 ![](https://i.imgur.com/jilJ6ss.png)
+
+#UML Klassediagram
+https://imgur.com/a/Il5udwm
