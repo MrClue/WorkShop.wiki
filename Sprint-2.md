@@ -15,9 +15,12 @@ F10 | Liste over bygninger | Det skal være muligt at hente en liste over bygnin
 F11 | Liste over aktuatorer | Det skal være muligt at hente en liste over aktuatorer associeret med en given bygning.
 F12 | Liste over sensor | Det skal være muligt at hente en liste over sensorer der er associeret med en given bygning.
 
+---
 
 # Verb / Noun Analysis
 ![](https://i.imgur.com/jilJ6ss.png)
+
+---
 
 # CRC-Kort
 
@@ -43,5 +46,9 @@ getType
 getPoint
 setPoint
 
+---
+
 # UML Klassediagram
 ![](https://i.imgur.com/8mZmXX7.png)
+
+---
