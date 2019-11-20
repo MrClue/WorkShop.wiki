@@ -39,6 +39,7 @@ Responsibilities | Collaborators
 getName | Sensor
 getSensors | Actuator
 getActuators
+getId
 
 ### Actuator
 Responsibilities | Collaborators
