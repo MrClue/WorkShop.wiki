@@ -49,6 +49,6 @@ setPoint
 ---
 
 # UML Klassediagram
-![](https://i.imgur.com/8mZmXX7.png)
+![](https://i.imgur.com/cOjA51Q.png)
 
 ---
