@@ -31,6 +31,7 @@ getBuildings | Building
 getSensors
 getActuartors
 addBuilding
+removeBuilding
 
 ### Building
 Responsibilities | Collaborators
