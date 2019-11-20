@@ -1,5 +1,5 @@
 # Opdateret UML klassediagram:
-![](https://i.imgur.com/YrTpeJo.png)
+![](https://i.imgur.com/OXaIZji.png)
 
 ### Sammenligning
 En væsentlig forskel på vores klassediagram og klassediagrammet i introduktionsvideoen er, at vi i stedet for at lave en ny klasse for VentilationsAktuatoren, der arver fra Actuator, har vi brugt en Enum til at angive hvilken slags Aktuator der er tale om.
