@@ -19,5 +19,29 @@ F12 | Liste over sensor | Det skal være muligt at hente en liste over sensorer 
 # Verb / Noun Analysis
 ![](https://i.imgur.com/jilJ6ss.png)
 
+# CRC-Kort
+
+### BuildingAdministrator
+Responsibilities | Collaborators
+---------------- | -------------
+getBuildings | Building
+getSensors
+getActuartors
+
+### Building
+Responsibilities | Collaborators
+---------------- | -------------
+getName | Sensor
+getSensors | Actuator
+getActuators
+
+### Actuator
+Responsibilities | Collaborators
+---------------- | -------------
+getName | ActuatorType
+getType
+getPoint
+setPoint
+
 #UML Klassediagram
 ![](https://i.imgur.com/8mZmXX7.png)
